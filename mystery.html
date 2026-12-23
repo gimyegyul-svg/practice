@@ -3,11 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>일정표</title>
+    <style>
+        body {
+            background-color: rgb(73, 9, 9);
+            color: white; }
+        table {
+            background-color: white;
+            color: rgb(0, 0, 0);
+            text-align: center;
+        }
+        th { background-color: yellow;
+        
+        }
+        }
+        th, td { background-color: black;
+            text-align: center;
+        }
+        table, th, td {
+    border: 1px solid red;
+    border-collapse: collapse;
+}
+
+    </style>
+   
+
 </head>
 
 <body>
-   <table border="1">
+   <table width="100%" >
         <caption>일정표</caption>
             <tr>
                 <th>장소</th>
@@ -21,48 +45,48 @@
                 <th>일요일</th>
             </tr>
             <tr>
-                <th>아지트</th>
-                <th>우즈</th>
-                <th>2시</th>
-                <th></th>
-                <th>3시</th>
-                <th>1시</th>
-                <th></th>
-                <th></th>
-                <th>10시</th>
+                <td>아지트</td>
+                <td>우즈</td>
+                <td>2시</td>
+                <td></td>
+                <td>3시</td>
+                <td>1시</td>
+                <td rowspan="4">살인 <br>쉬는날</td>
+                <td></td>
+                <td>10시</td>
             </tr>
              <tr>
-                <th>서면</th>
-                <th>머미</th>
-                <th></th>
-                <th>5시</th>
-                <th></th>
-                <th></th>
-                <th></th>
-                <th>8시</th>
-                <th></th>
+                <td>서면</td>
+                <td>머미</td>
+                <td></td>
+                <td>5시</td>
+                <td></td>
+                <td></td>
+                
+                <td>8시</td>
+                <td></td>
             </tr>
              <tr>
-                <th>광안리</th>
-                <th>방탈출</th>
-                <th></th>
-                <th></th>
-                <th>6시</th>
-                <th>2시</th>
-                <th></th>
-                <th></th>
-                <th>11시</th>
+                <td>광안리</td>
+                <td>방탈출</td>
+                <td></td>
+                <td></td>
+                <td>6시</td>
+                <td>2시</td>
+                
+                <td></td>
+                <td>11시</td>
             </tr>
              <tr>
-                <th>해운대</th>
-                <th>크씬</th>
-                <th>4시</th>
-                <th>5시</th>
-                <th>3시</th>
-                <th></th>
-                <th></th>
-                <th>12시</th>
-                <th></th>
+                <td>해운대</td>
+                <td>크씬</td>
+                <td>4시</td>
+                <td>5시</td>
+                <td>3시</td>
+                <td></td>
+                
+                <td>12시</td>
+                <td></td>
             </tr>
    </table> 
 </body>
